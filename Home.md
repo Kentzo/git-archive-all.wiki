@@ -1,1 +1,1 @@
-Welcome to the git-archive-all wiki!
+* [Getting Started](Getting Started)
