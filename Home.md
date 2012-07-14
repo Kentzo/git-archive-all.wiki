@@ -1,1 +1,1 @@
-* [Getting Started](Getting-Started)
+* [Getting Started](https://github.com/Kentzo/git-archive-all/wiki/Getting-Started)
