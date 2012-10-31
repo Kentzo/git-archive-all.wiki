@@ -74,7 +74,7 @@ The git-archive-all script has some other powerful features. Don't miss its [REA
 
 
 
-_Edited version of [Archive a Git Superproject and Its Submodules](http://dev.hong.me/blog/2012/03/31/archive-a-git-superproject-and-its-submodules/) by [Hong Xu](http://dev.hong.me)_
+_Edited version of [Archive a Git Superproject and Its Submodules](http://www.topbug.net/blog/2012/03/31/archive-a-git-superproject-and-its-submodules/) by [Hong Xu](http://www.topbug.net)_
 
 
 [Python]: http://www.python.org
