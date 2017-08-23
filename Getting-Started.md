@@ -15,9 +15,12 @@ working on Windows, there is also a
 python on Windows.
 
 ## Download git-archive-all and Use It
-
 First, visit [git-archive-all homepage][git-archive-all] and download
 [the git-archive-all script](https://raw.githubusercontent.com/Kentzo/git-archive-all/master/git_archive_all.py).
+
+### If you are working on a Mac with homebrew installed
+Run the following:
+`brew install git-archive-all`
 
 ### If you are working on a UNIX-like system
 
