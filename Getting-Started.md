@@ -73,7 +73,7 @@ such as [tar.gz][tar], [zip][].
 
 ## More
 
-The git-archive-all script has some other powerful features. Don't miss its [README](https://github.com/Kentzo/git-archive-all/blob/master/README.markdown).
+The git-archive-all script has some other powerful features. Don't miss its [README](https://github.com/Kentzo/git-archive-all/blob/master/README.rst).
 
 
 
