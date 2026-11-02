@@ -1,3 +1,6 @@
+> [!WARNING]
+> OUTDATED, see `git_archive_all.py --help`
+
 ## Install Python If You Don't Have It Installed
 
 _Skip this paragraph if you know you have installed Python_
